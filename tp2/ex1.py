@@ -4,3 +4,14 @@ if L == l:
     print("carré")
 else:
     print("rectangle")
+
+
+
+
+
+
+
+
+
+
+
