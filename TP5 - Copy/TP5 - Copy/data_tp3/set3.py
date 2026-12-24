@@ -1,15 +1,12 @@
-ID = ["EQ001","EQ002", "EQ003","EQ002","EQ004","EQ001","EQ005", "EQ003"] 
-id=set(ID)
-print(id)
-print(len(id))
-print("le nombre d'éléments de la liste:",len(id))
-print("le nombre d'éléments de l'ensemble:",len(ID))
-y=len(ID)
-x=len(id)
-if x<y:
-    print("le nombre d'éléments de la liste plus que de l'ensemble")
+gA = {"Python", "C", "SQL", "Git"} 
+gB = {"Python", "Java", "SQL", "Linux"} 
+print(" les compétences communes:", gB.intersection(gA))
+print("les compétences propres au groupe A:",gA.difference(gB))
+print("les compétences propres au groupe B:",gB.difference(gA))
+print ( gB.difference(gA)| gA.difference(gB)  | gB.intersection(gA) )
+
+if gB == gA:
+    print (" le groupe A possède toutes les compétences du groupe B")
 else:
-     print("le nombre d'éléments de la l' ensemble plus que de la liste ")
-for i in id:
-     print(i,':', ID.count(i))
+    print (" le groupe A ne possède pas  toutes les compétences du groupe B")
      
